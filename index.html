@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mengetik 10 Jari & Latihan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        .correct {
+            color: #10B981; /* Tailwind green-500 */
+        }
+        .incorrect {
+            color: #EF4444; /* Tailwind red-500 */
+            text-decoration: underline;
+        }
+        .current {
+            background-color: #BFDBFE; /* Tailwind blue-200 */
+            border-radius: 4px;
+            padding: 2px 0;
+        }
+        /* Custom scrollbar for text area */
+        textarea::-webkit-scrollbar {
+            width: 8px;
+        }
+        textarea::-webkit-scrollbar-track {
+            background: #e2e8f0; /* Tailwind gray-200 */
+            border-radius: 10px;
+        }
+        textarea::-webkit-scrollbar-thumb {
+            background: #94a3b8; /* Tailwind slate-400 */
+            border-radius: 10px;
+        }
+        textarea::-webkit-scrollbar-thumb:hover {
+            background: #64748b; /* Tailwind slate-600 */
+        }
+        .message-box {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: white;
+            padding: 2.5rem; /* Increased padding */
+            border-radius: 1rem; /* More rounded */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+            z-index: 1000;
+            text-align: center;
+            font-size: 1.5rem; /* Larger font size */
+            font-weight: 600; /* Semi-bold */
+            color: #1a202c; /* Darker text */
+            border: 2px solid #3b82f6; /* Blue border */
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+    <div class="max-w-4xl mx-auto bg-white shadow-lg rounded-xl p-6 sm:p-10">
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-blue-700 mb-4">
+                🚀 Mengetik 10 Jari: Tingkatkan Produktivitas Anda!
+            </h1>
+            <p class="text-lg text-gray-600">
+                Kuasai seni mengetik tanpa melihat keyboard dan rasakan perbedaannya.
+            </p>
+        </header>
+
+        <!-- Bagian Penjelasan Mengetik 10 Jari -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-blue-400 pb-2">
+                Apa Itu Mengetik 10 Jari?
+            </h2>
+            <p class="mb-4 text-gray-700 leading-relaxed">
+                Mengetik 10 jari, atau juga dikenal sebagai <b>touch typing</b>, adalah metode mengetik menggunakan semua sepuluh jari tanpa melihat keyboard. Setiap jari memiliki area tombol yang ditetapkan, memungkinkan Anda mengetik lebih cepat dan akurat.
+            </p>
+            <h3 class="text-2xl font-semibold text-gray-700 mb-4">
+                Manfaat Mengetik 10 Jari:
+            </h3>
+            <ul class="list-disc list-inside text-gray-700 mb-6 space-y-2">
+                <li><b>Kecepatan Mengetik yang Meningkat:</b> Dengan latihan, Anda dapat mencapai kecepatan mengetik yang jauh lebih tinggi.</li>
+                <li><b>Akurasi Lebih Baik:</b> Mengurangi kesalahan ketik karena posisi jari yang konsisten.</li>
+                <li><b>Efisiensi Waktu:</b> Selesaikan tugas mengetik lebih cepat, menghemat waktu berharga Anda.</li>
+                <li><b>Mengurangi Ketegangan Mata & Leher:</b> Tidak perlu terus-menerus melihat ke bawah ke keyboard.</li>
+                <li><b>Peningkatan Produktivitas:</b> Lebih fokus pada konten yang Anda tulis, bukan pada proses mengetik itu sendiri.</li>
+            </ul>
+            <h3 class="text-2xl font-semibold text-gray-700 mb-4">
+                Posisi Jari Dasar (Home Row):
+            </h3>
+            <p class="mb-4 text-gray-700 leading-relaxed">
+                Posisi awal untuk mengetik 10 jari adalah di baris "home row" keyboard Anda.
+            </p>
+            <ul class="list-disc list-inside text-gray-700 space-y-2">
+                <li>Jari kiri Anda diletakkan di tombol <code class="font-mono bg-gray-200 px-2 py-1 rounded">A S D F</code>.</li>
+                <li>Jari kanan Anda diletakkan di tombol <code class="font-mono bg-gray-200 px-2 py-1 rounded">J K L ;</code>.</li>
+                <li>Jempol Anda diletakkan di tombol <code class="font-mono bg-gray-200 px-2 py-1 rounded">Spasi</code>.</li>
+            </ul>
+            <p class="mt-4 text-gray-700 leading-relaxed">
+                Anda akan merasakan tonjolan kecil pada tombol F dan J. Ini adalah panduan taktil untuk membantu Anda menemukan posisi home row tanpa melihat.
+            </p>
+        </section>
+
+        <hr class="my-10 border-gray-300">
+
+        <!-- Bagian Aplikasi Latihan Mengetik -->
+        <section>
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-blue-400 pb-2">
+                Aplikasi Latihan Mengetik ⌨️
+            </h2>
+            <p class="mb-6 text-gray-700 leading-relaxed">
+                Gunakan aplikasi di bawah ini untuk melatih kecepatan dan akurasi mengetik 10 jari Anda. Ketik teks yang muncul di kotak di bawah ini.
+            </p>
+
+            <div class="bg-blue-50 p-6 rounded-lg shadow-inner mb-6">
+                <div class="flex justify-between items-center mb-4">
+                    <span id="textProgress" class="text-lg font-semibold text-blue-700">Teks 1 dari 10</span>
+                </div>
+                <div id="targetText" class="text-xl sm:text-2xl text-gray-800 mb-4 p-4 bg-white rounded-md border border-gray-300 min-h-[100px] overflow-auto leading-relaxed">
+                    <!-- Teks target akan dimuat di sini oleh JS -->
+                    Memuat teks latihan...
+                </div>
+                <textarea id="userInput" class="w-full p-4 text-xl sm:text-2xl border-2 border-blue-400 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 resize-y min-h-[80px]" placeholder="Mulai mengetik di sini..." autofocus></textarea>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6 text-center">
+                <div class="bg-purple-100 p-4 rounded-lg shadow-md">
+                    <p class="text-lg font-semibold text-purple-700">WPM:</p>
+                    <p id="wpm" class="text-3xl font-bold text-purple-900">0</p>
+                </div>
+                <div class="bg-green-100 p-4 rounded-lg shadow-md">
+                    <p class="text-lg font-semibold text-green-700">Akurasi:</p>
+                    <p id="accuracy" class="text-3xl font-bold text-green-900">0%</p>
+                </div>
+                <div class="bg-yellow-100 p-4 rounded-lg shadow-md">
+                    <p class="text-lg font-semibold text-yellow-700">Waktu:</p>
+                    <p id="timer" class="text-3xl font-bold text-yellow-900">0s</p>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button id="restartButton" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-75">
+                    Mulai Ulang Latihan
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Message Box for Completion -->
+    <div id="messageBox" class="message-box hidden">
+        <p id="messageText"></p>
+    </div>
+
+    <script>
+        const targetTextElement = document.getElementById('targetText');
+        const userInputElement = document.getElementById('userInput');
+        const wpmElement = document.getElementById('wpm');
+        const accuracyElement = document.getElementById('accuracy');
+        const timerElement = document.getElementById('timer');
+        const restartButton = document.getElementById('restartButton');
+        const textProgressElement = document.getElementById('textProgress');
+        const messageBox = document.getElementById('messageBox');
+        const messageText = document.getElementById('messageText');
+
+        let targetText = '';
+        let startTime;
+        let timerInterval;
+        let charIndex = 0;
+        let correctChars = 0;
+        let totalCharsTyped = 0;
+        let isTypingStarted = false;
+        let currentTextIndex = 0;
+
+        const texts = [
+            "Matahari terbit di timur, menyinari bumi dengan cahayanya yang hangat.",
+            "Kucing hitam melompat dengan anggun melewati pagar kayu yang tua.",
+            "Buku adalah jendela dunia, membuka pikiran kita pada pengetahuan baru.",
+            "Hujan turun rintik-rintik, membasahi dedaunan dan menyejukkan udara.",
+            "Gunung menjulang tinggi, diselimuti kabut tipis di pagi hari.",
+            "Teknologi telah mengubah cara kita hidup, bekerja, dan berkomunikasi.",
+            "Senyum adalah bahasa universal yang dapat dipahami oleh semua orang.",
+            "Laut biru membentang luas, menyimpan misteri dan keindahan di dalamnya.",
+            "Musik memiliki kekuatan untuk menyentuh jiwa dan membangkitkan emosi.",
+            "Sejarah adalah cerminan masa lalu yang membentuk masa depan kita."
+        ];
+
+        function getRandomText() {
+            // This function is no longer truly random, it cycles through the texts array.
+            // It's kept for consistency but the logic now depends on currentTextIndex.
+            return texts[currentTextIndex];
+        }
+
+        function loadNewText() {
+            targetText = getRandomText();
+            targetTextElement.innerHTML = ''; // Clear previous text
+            targetText.split('').forEach(char => {
+                const span = document.createElement('span');
+                span.textContent = char;
+                targetTextElement.appendChild(span);
+            });
+            // Highlight the first character
+            if (targetTextElement.children.length > 0) {
+                targetTextElement.children[0].classList.add('current');
+            }
+            updateTextProgress();
+        }
+
+        function updateTextProgress() {
+            textProgressElement.textContent = `Teks ${currentTextIndex + 1} dari ${texts.length}`;
+        }
+
+        function startTimer() {
+            startTime = new Date().getTime();
+            timerInterval = setInterval(() => {
+                const elapsedTime = Math.floor((new Date().getTime() - startTime) / 1000);
+                timerElement.textContent = `${elapsedTime}s`;
+            }, 1000);
+        }
+
+        function stopTimer() {
+            clearInterval(timerInterval);
+        }
+
+        function calculateResults() {
+            const elapsedTimeInMinutes = (new Date().getTime() - startTime) / 1000 / 60;
+            const wordsTyped = totalCharsTyped / 5; // Average word length is 5 characters
+            const wpm = elapsedTimeInMinutes > 0 ? Math.round(wordsTyped / elapsedTimeInMinutes) : 0;
+            const accuracy = totalCharsTyped > 0 ? Math.round((correctChars / totalCharsTyped) * 100) : 0;
+
+            wpmElement.textContent = wpm;
+            accuracyElement.textContent = `${accuracy}%`;
+        }
+
+        function showMessage(message) {
+            messageText.textContent = message;
+            messageBox.classList.remove('hidden');
+        }
+
+        function hideMessage() {
+            messageBox.classList.add('hidden');
+        }
+
+        function resetGame() {
+            stopTimer();
+            userInputElement.value = '';
+            charIndex = 0;
+            correctChars = 0;
+            totalCharsTyped = 0;
+            isTypingStarted = false;
+            wpmElement.textContent = '0';
+            accuracyElement.textContent = '0%';
+            timerElement.textContent = '0s';
+            hideMessage(); // Hide message box on reset
+
+            // If the button says "Teks Berikutnya", advance to the next text
+            if (restartButton.textContent === 'Teks Berikutnya') {
+                currentTextIndex++;
+                if (currentTextIndex >= texts.length) {
+                    currentTextIndex = 0; // Cycle back to the first text
+                    showMessage('Anda telah menyelesaikan semua teks latihan! Kembali ke awal.');
+                }
+            }
+            
+            loadNewText();
+            userInputElement.disabled = false;
+            userInputElement.focus();
+            restartButton.textContent = 'Mulai Ulang Latihan'; // Reset button text
+        }
+
+        userInputElement.addEventListener('input', (e) => {
+            if (!isTypingStarted) {
+                startTimer();
+                isTypingStarted = true;
+            }
+
+            const typedText = userInputElement.value;
+            totalCharsTyped = typedText.length;
+
+            const targetChars = targetTextElement.querySelectorAll('span');
+
+            // Remove 'current' class from previous character
+            if (charIndex > 0 && targetChars[charIndex - 1]) {
+                targetChars[charIndex - 1].classList.remove('current');
+            }
+
+            // Handle backspace
+            if (e.inputType === 'deleteContentBackward') {
+                if (charIndex > 0) {
+                    charIndex--;
+                    if (targetChars[charIndex]) {
+                        targetChars[charIndex].classList.remove('correct', 'incorrect');
+                        targetChars[charIndex].classList.add('current');
+                    }
+                }
+            } else {
+                const currentChar = targetText[charIndex];
+                const typedChar = typedText[charIndex];
+
+                if (typedChar === currentChar) {
+                    if (targetChars[charIndex]) {
+                        targetChars[charIndex].classList.remove('incorrect');
+                        targetChars[charIndex].classList.add('correct');
+                    }
+                    correctChars++;
+                } else {
+                    if (targetChars[charIndex]) {
+                        targetChars[charIndex].classList.remove('correct');
+                        targetChars[charIndex].classList.add('incorrect');
+                    }
+                }
+                charIndex++;
+
+                // Highlight the next character or indicate end of text
+                if (charIndex < targetChars.length && targetChars[charIndex]) {
+                    targetChars[charIndex].classList.add('current');
+                }
+            }
+
+            calculateResults();
+
+            // Check if typing is finished
+            if (charIndex === targetText.length) {
+                stopTimer();
+                userInputElement.disabled = true;
+                showMessage('Latihan selesai! Tekan "Teks Berikutnya" untuk melanjutkan.');
+                restartButton.textContent = 'Teks Berikutnya';
+            }
+        });
+
+        restartButton.addEventListener('click', resetGame);
+
+        // Initial load
+        window.onload = resetGame;
+    </script>
+</body>
+</html>
